@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Building Resilient REST APIs with React and Axios",
+      "author": "Aishiki Banerjee",
+      "category": "Engineering",
+      "tags": ["React", "Axios", "REST API"],
+      "content": "Modern single-page applications rely on predictable, well-structured communication between the client interface and backend services. When building CRUD workflows in React, separating your HTTP client configuration from UI components keeps error handling, request timeouts, and base URLs centralized.\n\nUsing Axios interceptors and explicit loading states ensures users never wonder whether a form submission succeeded or stalled. Pairing optimistic feedback with clean retry controls transforms flaky network moments into calm, recoverable experiences.\n\nAlways validate payloads on the client before sending mutations, enforce clear content boundaries, and provide accessible empty and error states whenever data is missing or unreachable.",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=Tn6-PIqc4UM",
+      "createdAt": "2026-12-01T10:30:00.000Z",
+      "updatedAt": "2026-12-01T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Visual Storytelling in Technical Writing",
+      "author": "Rohan Sen",
+      "category": "Design",
+      "tags": ["UX", "Media", "Typography"],
+      "content": "Great technical posts balance concise prose with purposeful visuals. A well-placed architecture diagram or short walkthrough clip communicates complex state transitions far faster than walls of text.\n\nKeep paragraphs focused, give media assets breathing room, and enforce sensible word budgets so readers can absorb the core takeaway in under five minutes.",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-05T14:15:00.000Z",
+      "updatedAt": "2026-12-05T14:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Rapid Prototyping with JSON Server",
+      "author": "Meera Nair",
+      "category": "Tutorials",
+      "tags": ["JSON Server", "Mock API", "CRUD"],
+      "content": "Before spinning up a full database and backend cluster, frontend teams can validate full CRUD user journeys using JSON Server. With a single db.json file, you immediately get GET, POST, PUT, PATCH, and DELETE endpoints with persistent disk storage.\n\nThis lets you test loading spinners, error banners, search queries, and validation rules against real HTTP semantics from day one.",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "createdAt": "2026-12-09T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    }
+  ]
+}
